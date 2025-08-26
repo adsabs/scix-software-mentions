@@ -1,0 +1,16 @@
+# Ignore Python cache and environment files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+env/
+venv/
+
+# Ignore the ADS API key file
+local_config*
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
